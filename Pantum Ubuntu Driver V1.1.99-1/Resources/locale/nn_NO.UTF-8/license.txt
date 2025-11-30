@@ -1,0 +1,76 @@
+Lisensavtalen for sluttbrukere
+
+Programvaren (som definert nedenfor) er underlagt vilkårene og betingelsene som er beskrevet i lisensavtalen nedenfor. 
+
+Zhuhai Pantum Electronics Co., Ltd ("Lisensgiver") ACCEPTERER LISENS FOR PROGRAMVAREN FRA DEN INDIVIDUELLE ELLER JURIDISKE PERSONEN FOR PROGRAMVAREN MOTTAK ("DU") KUN PÅ BETINGELSEN FOR MOTTAK AV ALLE VILKÅR I DETTE BRUKER INNHOLDET LISENSAVTALEN FOR SLUTTBRUKERE ("EULA") OG DENES OPPRETTELSE, DEN Personvernregler ("Personvernregler "). FØR DU KLIKKER PÅ KNAPPEN " Jeg er enig Lisensavtalen for sluttbrukere og PERSONVERNERKLÆRING" " (heretter referert til som " Jeg er enig "-KNAPPEN )PÅ SLUTTEN AV DETTE DOKUMENTET, ELLER INSTALLER, KOPIER, LAST NED ELLER BRUK PROGRAMVAREN, LES VILKÅRENE I DENNE KONTRAKTEN OG DETTE TILLEGGET TIL EULA, PERSONVERNREGLER. HVIS DU IKKE KLIKKER PÅ " Jeg er enig " BOUTON, KLIKKER DU PÅ BOUTON "NEXT" FOR installasjon AV PROGRAMVAREN, OG DEN ER INTERDIT HVIS DU VIL INSTALLERE, KOPIERE, OVERFØRE ELLER BRUKE PROGRAMVAREN TVERT IMOT, MÅ DU UMIDDELBART FJERNE PROGRAMVAREN FRA SYSTEMET. Av Ved å klikke PÅ "Jeg er enig" FOR Å INSTALLERE, LASTE NED ELLER BRUKE PROGRAMVAREN, GODTAR DU Å VÆRE BUNDET, GARANTERER DIN OVERHOLDELSE OG I DENNE PARTEN Å BLI EULA OG I HANS VEDLEGG, PERSONVERNREGLER.
+HVIS DU IKKE GODTAR Å VÆRE BUNDET AV DENNE EULA OG Personvernregler, KAN DU RETURNERE " Lisensgiverprodukt "IKKE BRUK OG DENNE PROGRAMVAREN CATHORZE (14) DAGER ETTER KJØPSDATOEN FOR Å FÅ REFUSJON I HENHOLD TIL KJØPSREFUSJONSPOLICYEN.
+VIKTIG MERKNAD: DEL 13 ER EN OBLIGATORISK BESTEMMELSE OM ANVENDELSE OG VOLDGIFT AV LOVEN OG AVVISER DIN RETT TIL Å DELTA I GRUPPESØKSMÅL ELLER VOLDGIFTSKLASSE FOR RETTSSAKER I ENHVER JURISDIKSJON.
+
+1. Programvaren
+"Programvaren" refererer til dataprogrammer som finnes i pakken levert av Lisensgiver, samt alle koder, teknikker, programvaren verktøy, formater, modeller, konsepter, metoder og ideer knyttet til dataprogrammer og alle relaterte dokumenter.
+
+2. Egenskapen
+Du anerkjenner og godtar at programvaren er de verdifulle forretningshemmelighetene til Lisensgiver og hans og at Lisensgiver eller tredjeparts rettighetshavere utelukkende eier utenlandske opphavsrettigheter og andre immaterielle rettigheter i og utenfor programvaren og alle kopier av dem. Bortsett fra at du uttrykkelig har godkjent i denne EULA, alle rettigheter til programvaren og alle eiendomsrettigheter immaterielle rettigheter som er reservert for av og for Lisensgiver og dets tredjeparts rettighetshavre. Ingen eiendomsrett eller eierskap til programvaren overføres. Du må reprodusere og inkludere merknader om opphavsrett og annen eiendom og på alle kopier, inkludert, men ikke begrenset til, delvise, fysiske eller elektroniske kopier av programvaren. I tilfelle endringer eller endringer i programvaren foreslås av deg, erkjenner du at du ikke har rett til,interesse for endringer eller endringer, og er også enige om at slike endringer eller endringer vil bli gjort eies utelukkende av Lisensgiver eller tredjeparts rettighetshavere.
+
+3. Lisens
+Ved aksept av denne EULA, i løpet av denne EULA, gir deg en Lisensgiver ikke-eksklusivt, ikke-overførbart, personlige licensen for å gjøre følgende, med forbehold om at du overholder vilkårene og betingelsene i denne EULA:
+(a) installere og bruke programvaren utelukkende med Det Lisensgiver Produktet som følger med programvaren, eller som programvaren er ment å spesifisere i all dokumentasjon relatert til programvaren eller Lisensgiver Produktet ("Lisensgiver Produktet");
+
+(b) Installere og bruke programvaren på en eller flere datamaskiner, om nødvendig for normal og planlagt bruk av Lisensgiver produktet;
+
+(c) bruke programvaren bare for din egen virksomhet eller til personlige formål vanligvis for å bruke Lisensgiver; 
+
+(d) Lag et rimelig antall kopier av programvaren bare for å støtte normal og tiltenkt bruk av programvaren, forutsatt at kopien inneholder alle eiendomsmerknadene som følger med programvaren, og denne kopien brukes bare til sikkerhetskopierings- eller installasjonsformål.
+
+(e) overføre eierskap av kopier av programvaren til en annen part ved å overføre en kopi av denne EULA og alle andre dokumenter, samt minst en full kopi uten endring av programvaren, forutsatt at:
+(I) Du, samtidig, overfører til den andre parten eller ødelegger alle kopier av programvaren;
+(ii) en slik overføring av eierskap avslutter lisensen din med Lisensgiver;
+(iii) denne overføringen overfører det Lisensgiver produktet som bruken av programvaren er begrenset til;
+(iv) denne parten godtar og samtykker i å være bundet av vilkårene og betingelsene i denne EULA med sin bruk av programvaren;
+(v) Det vil kompensere den innbilte i sin helhet mot ethvert krav, tap eller skade som følge av enhver svikt fra noen annen part for å overholde denne EULA, inkludert, uten begrensning, i forbindelse med eventuelle eksportkontrollproblemer.
+
+4. Begrenset 
+(A) Vil ikke, og vil ikke tillate andre å tillate, uten skriftlig forhåndssamtykke fra den innbilte:
+(i) bruke, kopiere, modifisere, slå sammen eller overføre kopier av programvaren eller deler av den, med mindre det er uttrykkelig autorisert av denne EULA;
+(Ii) foreta omvendt utvikling, kompilere omvendt eller omvendt montering eller forsøke å gjenskape programvaren eller oppdage kildekoden til programvaren, med mindre det er uttrykkelig autorisert av gjeldende lov uten mulighet for kontraktsmessig fraskrivelse;
+(Iii) en underlisensiering, inntekt, lån, leasing, marked, salg eller distribusjon av programvaren eller noen kopi av den;
+(Iv) lage derivater fra programvaren, endre eller deaktivere noen av programvaren autorisasjons- eller kontrollfunksjonene, eller fjerne, oppsamlet, separert eller skille noen av programvaren komponentene;
+(v) Bruke programvaren i verts-, tidsdelings- eller tjenestemiljø;
+(Vi) fjerne eiendomsanmeldelser eller etiketter på programvaren.
+
+(b) Du kan ikke eksportere eller videreeksportere programvaren eller deler av den, i strid med eksportrestriksjoner fra landets myndigheter.
+
+(c) Du må overholde eventuelle ytterligere programvaren begrensninger og begrensninger som kan være angitt i den tilknyttede dokumentasjonen.
+
+5. Oppdatering lisenser
+Hvis lisensgiver leverer programvaren som en oppdatering, oppdatering, ny versjon eller et tillegg (samlet kalt en "oppdatering"), vil den bare få lov til å bruke oppdatering hvis den har en gyldig lisens for programvare som identifiserer lisensgiver som kvalifisert for oppdatering. I den grad de erstatter oppdatering eller erstatter den opprinnelige programvaren, kan du slutte å bruke denne programvaren. Med mindre Lisensgiver angir at andre betingelser vil gjelde, vil denne EULA gjelde for hver oppdatering. I tilfelle en konflikt, råder disse begrepene over denne EULA.
+
+6. Tredjeparts programvaren 
+Når det gjelder programvaren (eller deler av den) som leveres under en tredjepartslisens ("tredjeparts programvaren"), overholder du også de ekstra lisensvilkårene som er pålagt av denne tredjeparts Lisensgiveren ("tredjeparts lisensvilkår"). Tredjeparts lisensbetingelser er vanligvis plassert i en fil som følger med programvaren. Lisensgiver vil imidlertid varsle deg om disse vilkårene på forespørsel. I tilfelle en konflikt, vil vilkårene for tredjeparts lisenser seire over denne EULA over denne tredjeparts programvaren.
+
+7. Samtykke til bruksdata
+Du erkjenner og godtar at lisensgiver (og dets tilknyttede selskaper) kan samle inn og bruke informasjonen du oppgir på (i) programvaren eller Produktene til lisensgiver, (ii) støttetjenester for Programvaren for å innrømme eller produkt, og (iii) din bruk av lisensgiver programvare eller produkter, som inkluderer: 1) Enhetsdata: Vi samler inn informasjon om datamaskinen og skriveren din, inkludert informasjon om operativsystemversjonen, informasjon om datanettverkskort og SSID og trådløst nettverkspassord koblet til datamaskinen, skrivernettverksinformasjon, skriverstatusinformasjon; 2) Skriverdriverdata: utskrifts- / skanneinnstillinger; lisensgiver og dets tilknyttede selskaper vil bare samle inn informasjonen som er nødvendig for å gi deg tjenester, eller du kan bare samle inn en samledel i stedet for all informasjonen ovenfor om visse operativsystemer basert på de forskjellige funksjonene til produktet på disse systemene. Alle personopplysninger og personopplysninger som samles inn behandles i samsvar med de lisensgiver Personvernregler (klikk på knappen Personvernregler på slutten av dokumentet for å se hele teksten i Personvernregler). Personvernregler er et vedlegg til EULA og har samme juridiske effekt som EULA. Med unntak av det eneste formålet med å levere tjenester til deg, skal lisensgiver ikke bruke dataene på en måte som identifiserer deg personlig.
+
+8. UTELUKKELSE AV GARANTI
+Detaljene om garantien og begrensningene til maskinvaren som inneholder programvaren, er beskrevet i garantierklæringen som følger med dette materialet. BORTSETT FRA TIDLIGERE UTTRYKKELIGE GARANTIER BARE I MEDIA OG MATERIALE. SOSIAL KOMMUNIKASJON, PROGRAMVAREN ER IKKE BERETTIGET OG LEVERES "SOM DEN ER" OG UTEN NOEN GARANTIER, ERKLÆRING ELLER GARANTI AV NOE SLAG, EKSPLISITT ELLER UNDERFORSTÅTT, ELLER IKKE-JURIDISK, INKLUDERT GARANTIER OM MARKEDSFØRING ELLER TILPASNING TIL EN BESTEMT BRUK, TITTEL, INGEN FORFALSKNING OG EVENTUELLE GARANTIER SOM KAN HA SOM FØLGE AV EN ATFERD, PRAKTISK BRUK ELLER KOMMERSIELL HANDEL. DEN lisensgiver representerer ikke, GARANTERER ELLER GARANTIER AT BRUKEN AV PROGRAMVAREN MÅ VÆRE UAVBRUTT ELLER FEILFRITT eller kompatible med databehandling miljøet du bruke, eller AT FEIL KAN ELLER BLI RETTET. Den kompetente domstolen kan ikke tillate utelukkelse av en underforstått garanti, så de ovennevnte utelukkelsene kan ikke gjelde for deg, og du kan ha andre juridiske rettigheter av en kompetent domstol.
+
+9. BEGRENSNING AV KLAGE
+lisensgiveren kumulativt ansvar for alle tap og skader under eller i henhold til denne EULA, inkludert, men ikke begrenset til, de som oppstår fra kontrakten, erstatningsansvar (herunder handlinger basert på uaktsomhet, objektivt ansvar og / eller forsett), garanti, erstatning eller annen teori om ansvar, og om for manglende levering eller utførelse eller for design, ytelse, bruk, defekt eller feil, og programvaren bare og eksklusive midler er begrenset til det høyeste beløpet du betalte for programvaren eller US $ 5,00.UNDER INGEN LISENSGIVER ELLER  DERES TREDJEPARTS LISENSGIVER ELLER DERES DATTERSELSKAPER, LEVERANDØRER, DISTRIBUTØRER ELLER FORHANDLERE VIL VÆRE ANSVARLIGE FOR TAP AV FORTJENESTE, DATA, DRIFTSAVBRUDD ELLER INDIREKTE, FØLGESKADER, TILFELDIGE, GARANTIER, KOPIER, STRAFFENDE ELLER PÅLITELIGE ELLER SPESIELLE RELATIVT SOM FØLGE AV BRUK ELLER KAN IKKE BRUKE PROGRAMVAREN, SELV OM DENNE SKADEN ER ELLER ER OVERSKUELIG LISENSENE ELLER LISENSINNEHAVERNE ELLER LISENSINNEHAVERNE AVTALTE DISTRIBUTØRER HAR BLITT INFORMERT OM MULIGHETEN FOR SLIK SKADE ELLER ENHVER FORESPØRSEL AV DEG PÅ GRUNNLAG AV EN TREDJEPARTSFORESPØRSEL, OG AT KRAVET ER BASERT PÅ EN KONTRAKT, EN FORSEELSE (INKLUDERT UAKTSOMHET, ANSVAR SERIØS OG GJENNOMFØRING AV INTENSJONER), GARANTI, KOMPENSASJON ELLER ANNEN ANSVARSTEORI. GODTA (A) ANSVARSGRENSENE I DENNE EULA EN BELØNNING SOM REPRESENTERER NYTTIG OG NØDVENDIG FOR LISENS DU HAR INNRØMMET PROGRAMVAREN OG (B) DISSE GRENSENE GJØR DETTE EULA BRYTER SITT GRUNNLEGGENDE FORMÅL MED MANGEL PÅ LØSNING ELLER ANNET. Kompetanse kan ikke autorisere ansvarsbegrensninger, så begrensningene ovenfor kan ikke du og du andre juridiske rettigheter av en kompetent domstol.
+
+10. Forklaring av begrensede rettigheter
+Den erkjenner at programvaren er en kommersiell programvaren utviklet til private kostnader. Dine bruksrettigheter, duplisert eller er begrenset ved å avsløre denne EULA. I tilfelle sluttbrukeren et amerikansk myndighetsorgan, bruk, dupliseringsrapportering vil være begrenset, som angitt her, så langt som mulig av tillegget til det føderale oppkjøpet av Federal Acquisition Defense, som tilfellet kan være.
+
+11. Oppsigelse
+Du kan når som helst avslutte lisensen din ved å ødelegge programvaren og alle kopier av programvaren eller på annen måte beskrevet i denne EULA. Lisensen din til å bruke programvaren avsluttes umiddelbart og automatisk uten varsel hvis du ikke strengt overholder denne EULA.  Ved oppsigelse av denne lisensen vil du umiddelbart avslutte all bruk av programvaren og ødelegge alle kopier av programvaren. Lisensgiver forbeholder seg retten til å endre priser, funksjoner, spesifikasjoner, funksjoner, funksjoner, lisensvilkår, utgivelsesdatoer, generell tilgjengelighet eller andre funksjoner i programvaren.
+
+12. Flere
+Denne EULA kan bare endres skriftlig signert av deg og en autorisert representant for Concedant. Hvis en klausul i denne EULA av en eller annen grunn viser seg å være ulovlig eller ikke rettskraftig av en kompetent domstol,  vilkårene i denne EULA vil forbli i kraft og full effekt, med begrepet overtredelse begrenset eller endret som en nødvendig for å gjøre det mulig.
+
+13. GJELDENDE LOV OG JURISDIKSJON
+13.1 EULA styres og tolkes i samsvar med den konfliktfrie anvendelsen av juridiske prinsipper i lovene i Folkerepublikken Kina.
+13.2 Enhver tvist som oppstår fra eller i forbindelse med EULA vil bli henvist til Shenzhen International Court of Arbitration (SCIA) for voldgift.  Denne voldgiften vil finne sted i Shenzhen, i samsvar med eksisterende voldgiftsregler.Antall dommere er ett, og voldgiftsspråket er engelsk.
+13.3 UTELUKKELSE FRA GRUPPESØKSMÅL OG GRUPPEVOLDGIFT.  DU OG PANTUM ER ENIGE OM AT HVER PART BARE KAN DISTRIBUERE TVISTER MOT DEN ANDRE PARTEN FOR ÉN PERSON, OG IKKE SOM EN KLAGE ELLER ET KLASSEMEDLEM I EN KLASSE- ELLER representanter formell, INKLUDERT FØDERALE KLASSER ELLER KLASSEKLASSER. KLASSESAKSJONER, GRUPPSNIVÅVEDLAG, PRIVATE ADVARSLER GENERELLE TILTAK OG EVENTUELLE ANDRE VIRKNINGER SOM EN PERSON FUNGERER I ET REPRESENTANT FORMÅL, ER IKKE TILLATT. I VOLDGIFTSSAKEN SOM ER BESKREVET I DETTE AVSNITTET, ER DERFOR IKKE EN VOLDGIFTSDOMMER VIL KOMBINERE ELLER MER KONSULERE EN PART UTEN SKRIFTLIGE KRAV FRA samtykkePARTENE I alle berørte en voldgiftsprosess.
+13.4 AVSNITT 13.3 APPLY HAR ALLTID, UAVHENGIG AV LOVEN OG AV GJELDENDE LOV OG JURISDIKSJON.
+
+Zhuhai Pantum Electronics Co., Ltd.
+1. januar 2021
